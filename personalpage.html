@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Personal Webpage</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(-45deg, #000, #111, #222, #000);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Left side (profile) */
+    .left {
+      width: 40%;
+      background: #111;
+      text-align: center;
+      padding: 50px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 3px 0 10px rgba(255, 255, 255, 0.1);
+    }
+
+    /* Name transition animation */
+    .intro {
+      font-size: 26px;
+      font-weight: bold;
+      color: #fff;
+      margin-bottom: 20px;
+      text-align: center;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 2px solid #fff;
+      width: 0;
+      animation: typing 3s steps(25, end) forwards, blink 0.75s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    img {
+      width: 250px;
+      height: 250px;
+      border: 3px solid #fff;
+      border-radius: 12px;
+      box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.4);
+      margin-top: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    img:hover {
+      transform: scale(1.08);
+      box-shadow: 0px 0px 25px rgba(255, 255, 255, 0.8);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* Right side (content) */
+    .right {
+      width: 60%;
+      padding: 50px;
+      background: #000;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    details {
+      background: #111;
+      color: #fff;
+      margin: 20px 0;
+      padding: 18px;
+      border: 2px solid #fff;
+      border-radius: 8px;
+      transition: 0.4s ease;
+      box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.2);
+      overflow: hidden;
+    }
+
+    details[open] {
+      background: #1a1a1a;
+      animation: expand 0.5s ease;
+    }
+
+    @keyframes expand {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1.3em;
+      color: #ccc;
+    }
+
+    details p {
+      margin-top: 12px;
+      color: #eee;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      background: #111;
+      padding: 12px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      color: #aaa;
+      font-size: 14px;
+      box-shadow: 0 -2px 6px rgba(255, 255, 255, 0.2);
+      animation: fadeUp 2s ease-in-out;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <!-- Left side -->
+    <div class="left">
+      <div class="intro">Hi, I am Geoan N B</div>
+      <img src="C:\Users\nayan\OneDrive\Desktop\GEOAN.jpg" alt="Profile Picture">
+    </div>
+
+    <!-- Right side -->
+    <div class="right">
+      <details>
+        <summary>About Me</summary>
+        <p>Hello! I’m Geoan N B, a B.Tech student passionate about technology and learning.Currently Pursuing btech cse with AIML.Looking for experiance in IT domain</p>
+      </details>
+
+      <details>
+        <summary>My Education</summary>
+        <p>Currently I am studying B.Tech at CHRIST (Deemed to be University), Bangalore.  
+           I completed my schoolings at Kochi, Kerala.</p>
+      </details>
+
+      <details>
+        <summary>My Location</summary>
+        <p>I live in Kochi, Kerala, India.</p>
+      </details>
+
+      <details>
+        <summary>My Hobbies</summary>
+        <p>I enjoy exploring the world of coding, immersing myself in thought-provoking books,
+           experiencing the joy of music, and traveling to discover new cultures and perspectives.</p>
+      </details>
+
+      <details>
+        <summary>Contact</summary>
+        <p>Email:geoan.nb@example.com <br> Phone: +919400009786</p>
+      </details>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Geoan N B</p>
+  </footer>
+
+</body>
+</html>
